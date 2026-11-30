@@ -1,0 +1,7 @@
+-r requirements.txt
+
+# Instructor: update this exact arena commit only when intentionally changing the grading API.
+ai-poker-arena @ git+https://github.com/grieggs/AIPokerArena.git@42a81e9515fbf5111a555dec0445f41e148d6c8a
+
+pytest>=8.3,<9
+ruff>=0.8,<1

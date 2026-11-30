@@ -1,0 +1,2 @@
+# Add third-party packages needed by your agent here, one per line.
+# The arena itself and student development tools are installed separately.

@@ -1,0 +1,7 @@
+{
+  "team": "CHANGE ME: team name",
+  "agent_name": "CHANGE ME: Holdem agent name",
+  "game": "holdem",
+  "version": "0.1.0",
+  "authors": ["CHANGE ME: author name"]
+}
