@@ -1,8 +1,5 @@
 # Poker Agent Submission
 
-> **Assignment:** Your instructor will replace this block with the goals, rules,
-> allowed dependencies, grading rubric, and due date for this assignment.
-
 Build a runnable poker-playing agent for the
 [AI Poker Arena](https://github.com/grieggs/AIPokerArena). The referee owns the
 game state. Your code receives a safe, immutable observation and a tuple of legal
