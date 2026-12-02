@@ -124,7 +124,11 @@ For Leduc, `observation.private_cards` has one card such as `"Q1"`; the public
 private tuple has two cards and the public board grows through flop, turn, and
 river. Hold'em may offer several legal `RaiseTo` suggestions. The optional
 `min_raise_to` and `max_raise_to` fields also describe the legal integer raise
-range for agents that calculate their own size.
+range for agents that calculate their own size. Full Hold'em tournaments use
+2-, 6-, and 9-player tables when enough teams enter. Use
+`len(observation.players)` and the visible player states instead of assuming a
+fixed number of opponents. The [tournament rules](https://github.com/grieggs/AIPokerArena/blob/main/docs/tournament_rules.md)
+explain the schedule and scoring.
 
 The arena's [Hold'em walkthrough notebook](https://github.com/grieggs/AIPokerArena/blob/main/notebooks/03_build_a_holdem_agent.ipynb)
 shows real public observations at each street and builds a starter policy step by
